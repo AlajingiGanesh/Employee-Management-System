@@ -1,53 +1,137 @@
-# Employee Management System In Java Swing
+# Employee Management System
 
-![GitHub repo size](https://img.shields.io/github/repo-size/prathameshdhande22/Employee-Management-System?color=brown&logo=github&style=flat-square) &nbsp;
-![IDE](https://img.shields.io/badge/IDE-Eclipse%202022--12-yellowgreen?logo=eclipse&style=flat-square) &nbsp;
-![Language](https://img.shields.io/badge/Language-Java-blue?logo=java&style=flat-square) &nbsp;
-![GitHub](https://img.shields.io/github/license/Prathameshdhande22/Employee-Management-System?logo=github)
+A Java Swing desktop application developed as a second-year mini project to manage employee records using Java, JDBC, and MySQL. The application provides a simple graphical interface for performing CRUD (Create, Read, Update, Delete) operations on employee data.
 
-This is a Java Swing application for managing employee information. This project was created using JDK 17 and Eclipse 2022-12.
+---
 
-It has the following functionalities:
+## Team
 
-**Add employee:** Allows you to add a new employee to the system by entering their personal and employment details. <br/>
-**Delete employee:** Allows you to delete an existing employee from the system. <br/>
-**Update employee:** Allows you to update the personal and employment details of an existing employee. <br/>
-**Display employee:** Shows a list of all employees in a JTable, with their personal and employment details.
+- Alajingi Ganesh
+- Lambadi Naveen
 
-# Classes :
+---
 
-The application consists of the following classes:
+## Objectives
 
-**CreateConnection:** This class is responsible for establishing a connection with a database using JDBC. Edit the CreateConnection.java file to provide your database details. <br/>
-**Operations:** This class contains methods for inserting, deleting, and updating employee records in the database. <br/>
-**Query:** This class contains methods for retrieving employee records from the database. <br/>
-**Windows:** This is the main GUI class, which handles user interactions and displays the employee information in a JTable. <br/>
-**Employee:** This class stores the personal and employment details of a single employee. <br/>
+- Learn Java Swing GUI development
+- Understand JDBC connectivity
+- Perform CRUD operations using MySQL
+- Practice desktop application development
 
-# Prerequisites
+---
 
-**MySQL database:** The application uses a MySQL database to store employee records. The SQL script in [Resources/Script.sql](Resources/Script.sql) creates the required database, tables, and function.
+## Features
 
-**MySQL Connector library:** Add the MySQL connector JAR file from [Resources](Resources) to your project classpath or IDE libraries. This library is required to establish a connection with the MySQL database using JDBC.
+- Add Employee
+- Update Employee
+- Delete Employee
+- Display Employee Records
+- Employee ID Auto Generation
+- Input Validation
+- JTable for Record Display
+- MySQL Database Integration
 
-# How to run the application :
+---
 
-1. Clone the repository to your local machine.
-2. Open the project in an IDE such as Eclipse or IntelliJ.
-3. Start MySQL and import the SQL script from [Resources/Script.sql](Resources/Script.sql) to create the database schema.
-4. If you are using a locally installed MySQL server, make sure the MySQL service is running and that you have created the database and tables either by importing the script or by running the SQL manually.
-5. Open the database connection class and update the URL, username, and password to match your local MySQL setup.
-6. Add the connector JAR from [Resources](Resources) to your project libraries or classpath.
-7. Build and run the main Java class from your IDE.
-8. The application will open in a new window. Follow the prompts to add, delete, update, or display employees.
+## Technologies Used
 
-# Demo :
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- Eclipse / VS Code
 
-Demo Of this Project is Uploaded on Youtube. <br/>
-Click Here 👉 [Youtube Link](https://youtu.be/8Mv5mN37nJM)
+---
 
-## Note :
+## Project Structure
 
-This application is just a basic example of how to build an employee management system using Java Swing. You can modify and expand upon the code to add additional features and functionality as needed.
+```
+src/
+└── project/
+    ├── CreateConnection.java
+    ├── Employee.java
+    ├── Operations.java
+    ├── Query.java
+    └── Window.java
 
-## Author : Prathamesh Dhande
+Resources/
+├── Script.sql
+└── mysql-connector-java-8.0.30.jar
+```
+
+---
+
+## Database
+
+Database: MySQL
+
+Tables
+
+- employee
+
+The SQL script is available in:
+
+```
+Resources/Script.sql
+```
+
+---
+
+## How to Run
+
+1. Clone this repository
+
+```
+git clone https://github.com/AlajingiGanesh/Employee-Management-System.git
+```
+
+2. Create the database using
+
+```
+Resources/Script.sql
+```
+
+3. Add MySQL Connector JAR
+
+4. Update database credentials in
+
+```
+CreateConnection.java
+```
+
+5. Run
+
+```
+Window.java
+```
+
+---
+
+## Future Enhancements
+
+- Search Employee
+- Export to Excel/CSV
+- Login Authentication
+- Dashboard
+- Department Management
+- Attendance Management
+
+---
+
+## Learning Outcomes
+
+Through this project we learned
+
+- Java Swing
+- Event Handling
+- JDBC
+- SQL CRUD Operations
+- JTable
+- Object-Oriented Programming
+- Database Connectivity
+
+---
+
+## License
+
+This project is developed for educational purposes.
