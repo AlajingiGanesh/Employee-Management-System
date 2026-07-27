@@ -11,17 +11,6 @@ A Java Swing desktop application developed as a second-year mini project to mana
 
 ---
 
-## Screenshots
-
-### Home Screen
-![Home](screenshots/Home.png)
-
-### Employee Records
-![Database](screenshots/AddEmployee.png)
-.png)
-
----
-
 ## Objectives
 
 - Learn Java Swing GUI development
@@ -41,6 +30,17 @@ A Java Swing desktop application developed as a second-year mini project to mana
 - Input Validation
 - JTable for Record Display
 - MySQL Database Integration
+
+- ---
+
+## Screenshots
+
+### Home Screen
+![Home](screenshots/Home.png)
+
+### Employee Records
+![Database](screenshots/AddEmployee.png)
+.png)
 
 ---
 
